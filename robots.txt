@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://langsungjadi.biz.id/sitemap.xml
