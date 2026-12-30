@@ -9,12 +9,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Tampilkan isi ZIP
-        run: unzip -l deploy-langsungjadi.biz.id-31des.zip
+        run: unzip -l deploy-langsungjadi.biz.id-seo31des.zip
       - name: Ekstrak ZIP ke root repo
         run: |
           rm -rf /tmp/seo_extract
           mkdir -p /tmp/seo_extract
-          unzip -o deploy-langsungjadi.biz.id-31des.zip -d /tmp/seo_extract
+          unzip -o deploy-langsungjadi.biz.id-seo31des.zip -d /tmp/seo_extract
           find /tmp/seo_extract -maxdepth 3 -type f | sort
           entries=$(find /tmp/seo_extract -mindepth 1 -maxdepth 1 | wc -l)
           first=$(find /tmp/seo_extract -mindepth 1 -maxdepth 1 | head -n 1)
